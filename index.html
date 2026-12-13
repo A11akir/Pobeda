@@ -1,22 +1,22 @@
 <!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Дневник тренировок</title>
 <style>
 :root { color-scheme: dark; }
-:focus-visible { outline: 2px solid #bc9aff; outline-offset: 3px; }
-:root{font:16px/1.5 Inter,system-ui,sans-serif;color:#f4f3ff;background:#0c0d19}*{box-sizing:border-box}body{margin:0}header{background:linear-gradient(115deg,#231851,#6035cb 65%,#9464ff);color:white;padding:24px max(5vw,calc((100vw - 900px)/2));border-bottom:5px solid #c1ff64}h1{font-size:clamp(1.7rem,5vw,2.7rem);letter-spacing:-.05em;margin:0}nav,main{max-width:930px;margin:auto;padding:16px}nav,.line{display:flex;gap:8px;align-items:center;flex-wrap:wrap}nav{border-bottom:1px solid #30334d}nav a{margin-left:auto;color:#c3afff}button,input,select{font:inherit;border:1px solid #515471;border-radius:8px;padding:8px 12px;background:#191c30;color:inherit;max-width:100%}button{cursor:pointer;font-weight:600}button[aria-current=true],.primary{background:#c1ff64;color:#151921;border-color:#c1ff64}button:disabled{opacity:.55}h2{font-size:1.55rem;letter-spacing:-.04em}h3{margin:0 0 10px}article,fieldset,.box{background:#191c30;border:1px solid #30334d;border-radius:14px;padding:18px;margin:12px 0}fieldset{min-width:0}legend{font-weight:bold}.muted,small{color:#bbc0d9}label{display:inline-grid;gap:4px}form>label{display:grid;margin:10px 0}.set{display:grid;grid-template-columns:45px 1fr 1fr auto;align-items:end;gap:8px;margin:8px 0}.set input{width:100%}.set small{align-self:center}.metric{font-size:1.55rem;font-weight:700;color:#c1ff64}.chart{width:100%;display:block;height:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #30334d;padding:7px 3px}th:first-child,td:first-child{text-align:left}th{font-size:.875rem}#status{max-width:900px;margin:auto;color:#ffbb77}.empty{padding:18px;border-left:3px solid #c1ff64;background:#1d2037}.exercise{margin:5px}.foot{margin-top:16px}button:hover{filter:brightness(1.13)}@media(max-width:480px){nav{gap:4px}nav button,nav a{font-size:.9rem;padding:7px}.set{grid-template-columns:30px 1fr 1fr auto}.box,fieldset{padding:12px}}
-.chart text { fill: #bbc0d9; }
+:focus-visible { outline: 2px solid #61ede0; outline-offset: 3px; }
+:root{font:16px/1.5 Inter,system-ui,sans-serif;color:#f4f3ff;background:#061519}*{box-sizing:border-box}body{margin:0}header{background:linear-gradient(115deg,#003b43,#007c80 65%,#00aca5);color:white;padding:24px max(5vw,calc((100vw - 900px)/2));border-bottom:5px solid #ff993f}h1{font-size:clamp(1.7rem,5vw,2.7rem);letter-spacing:-.05em;margin:0}nav,main{max-width:930px;margin:auto;padding:16px}nav,.line{display:flex;gap:8px;align-items:center;flex-wrap:wrap}nav{border-bottom:1px solid #24454a}nav a{margin-left:auto;color:#61ede0}button,input,select{font:inherit;border:1px solid #376065;border-radius:8px;padding:8px 12px;background:#10282d;color:inherit;max-width:100%}button{cursor:pointer;font-weight:600}button[aria-current=true],.primary{background:#ff993f;color:#151921;border-color:#ff993f}button:disabled{opacity:.55}h2{font-size:1.55rem;letter-spacing:-.04em}h3{margin:0 0 10px}article,fieldset,.box{background:#10282d;border:1px solid #24454a;border-radius:14px;padding:18px;margin:12px 0}fieldset{min-width:0}legend{font-weight:bold}.muted,small{color:#b4d1d1}label{display:inline-grid;gap:4px}form>label{display:grid;margin:10px 0}.set{display:grid;grid-template-columns:45px 1fr 1fr auto;align-items:end;gap:8px;margin:8px 0}.set input{width:100%}.set small{align-self:center}.metric{font-size:1.55rem;font-weight:700;color:#ff993f}.chart{width:100%;display:block;height:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #24454a;padding:7px 3px}th:first-child,td:first-child{text-align:left}th{font-size:.875rem}#status{max-width:900px;margin:auto;color:#ffbb77}.empty{padding:18px;border-left:3px solid #ff993f;background:#143338}.exercise{margin:5px}.foot{margin-top:16px}button:hover{filter:brightness(1.13)}@media(max-width:480px){nav{gap:4px}nav button,nav a{font-size:.9rem;padding:7px}.set{grid-template-columns:30px 1fr 1fr auto}.box,fieldset{padding:12px}}
+.chart text { fill: #b4d1d1; }
 .chart line { stroke: #414561; }
-.chart polyline { stroke: #c1ff64; }
-.chart circle { fill: #c1ff64; }
+.chart polyline { stroke: #ff993f; }
+.chart circle { fill: #ff993f; }
 @media (max-width: 410px) {
   nav button, nav a { padding-inline: 5px; font-size: .82rem; }
 }
 
-    dialog { width: min(92vw, 560px); background: #191c30; border: 1px solid #515471; border-radius: 16px; }
+    dialog { width: min(92vw, 560px); background: #10282d; border: 1px solid #376065; border-radius: 16px; }
     dialog::backdrop { background: #080913cc; }
-    textarea { width: 100%; background: #0c0d19; color: inherit; font: inherit; padding: 12px; border-radius: 8px; }
-    footer { max-width: 930px; margin: auto; padding: 16px; color: #bbc0d9; font-size: .85rem; }
+    textarea { width: 100%; background: #061519; color: inherit; font: inherit; padding: 12px; border-radius: 8px; }
+    footer { max-width: 930px; margin: auto; padding: 16px; color: #b4d1d1; font-size: .85rem; }
     label { min-width: 0; max-width: 100%; }
-    #open-note { margin-left: auto; color: #c3afff; }
+    #open-note { margin-left: auto; color: #61ede0; }
   </style><header><h1>Дневник тренировок</h1></header><nav aria-label="Разделы"><button data-tab="journal">Журнал</button><button data-tab="presets">Шаблоны</button><button data-tab="stats">Статистика</button><button id="open-note">Заметка</button></nav><main id="app"></main><p id="status" role="status"></p>
     <footer>Записи хранятся в этом браузере на этом устройстве.</footer>
     <dialog>
